@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokéDex Lite</title>
+    <script type="module" crossorigin src="/assets/index-gGPaX7cm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Czky9vec.css">
+  </head>
+  <body>
+    <header class="container">
+      <h1>PokéDex Lite</h1>
+      <p class="tagline">Search Pokémon by name or browse the list</p>
+    </header>
+
+    <main class="container">
+      <section class="controls">
+        <input id="search" type="text" placeholder="e.g. pikachu" aria-label="Search by name" />
+        <button id="btnSearch">Search</button>
+        <button id="btnClear" class="ghost">Clear</button>
+        <span id="status" aria-live="polite"></span>
+      </section>
+
+      <section class="list-controls">
+        <label for="limit">Results:</label>
+        <select id="limit">
+          <option value="12" selected>12</option>
+          <option value="24">24</option>
+          <option value="48">48</option>
+        </select>
+        <button id="btnLoad">Load</button>
+      </section>
+
+      <section id="grid" class="grid" aria-live="polite"></section>
+    </main>
+
+    <!-- Details modal -->
+    <dialog id="details">
+      <div class="modal">
+        <button id="close" class="close" aria-label="Close">×</button>
+        <div class="modal-body">
+          <img id="d-img" alt="" />
+          <div class="info">
+            <h2 id="d-name"></h2>
+            <p id="d-types"></p>
+            <div id="d-stats" class="stats"></div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="container foot">
+      <small>Built with Axios + Anime.js • Bundled by Vite • © 2025 Helin Zamar</small>
+    </footer>
+
+  </body>
+</html>
